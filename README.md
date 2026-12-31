@@ -8,6 +8,7 @@ I'm a Computer Science Engineering student at Indrashil University (graduating 2
 
 ## 🚀 Featured projects
 
+- **[Logo Design Studio](https://github.com/antrralpandey/logo-design-studio)** — an open-source logo design skill for AI agents. It researches competitors, explores three original concepts, and tests the strongest SVG logo at 16 px, with an offline proof tool and a [live demo](https://antrralpandey.github.io/logo-design-studio/).
 - **[BugDost](https://github.com/antrralpandey/bugdost)** — my QA study agent built with Strands Agents and my own MCP server. Five tools: notes search, severity/priority helper, defect report writer, quiz maker, study plan maker. Local demo runs without any AWS bill.
 - **[NotesDost](https://github.com/antrralpandey/notesdost)** — a RAG AI assistant over my own study notes. Local TF-IDF retrieval with citations, plus Amazon Bedrock Knowledge Bases mode. If the answer is not in my notes, it says so instead of guessing.
 - **[StudyShare](https://studyshare.space-z.ai)** — a website where students find semester study material.
